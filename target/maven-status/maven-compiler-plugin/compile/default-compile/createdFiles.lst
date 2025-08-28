@@ -1,0 +1,8 @@
+SwagLabsTest/Resources/ExtentReportedNG.class
+SwagLabsTest/PageObjects/ProductCatalogue.class
+SwagLabsTest/PageObjects/LoginPage.class
+SwagLabsTest/PageObjects/ConfirmationPage.class
+SwagLabsTest/PageObjects/CheckoutPage.class
+SwagLabsTest/PageObjects/CartPage.class
+SwagLabsTest/AbstractComponents/AbstractComponent.class
+SwagLabsTest/PageObjects/ThankyouPage.class

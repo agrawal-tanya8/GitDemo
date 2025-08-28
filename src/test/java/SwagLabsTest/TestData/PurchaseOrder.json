@@ -1,0 +1,12 @@
+[
+{
+"email":"standard_user",
+"password":"secret_sauce",
+"product":"Sauce Labs Bike Light"
+},
+{
+"email":"performance_glitch_user",
+"password":"secret_sauce",
+"product":"Sauce Labs Onesie"
+}
+]
